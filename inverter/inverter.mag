@@ -1,0 +1,43 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1778034313
+<< error_p >>
+rect 129 3847 187 3853
+rect 129 3813 141 3847
+rect 129 3807 187 3813
+<< error_s >>
+rect 299 714 333 732
+rect 299 678 369 714
+rect 316 644 387 678
+rect 316 -1217 386 644
+rect 498 576 556 582
+rect 498 542 510 576
+rect 498 536 556 542
+rect 498 -1134 556 -1128
+rect 498 -1168 510 -1134
+rect 498 -1174 556 -1168
+rect 316 -1253 369 -1217
+<< metal1 >>
+rect 0 0 200 200
+rect 0 -400 200 -200
+rect 0 -800 200 -600
+rect 0 -1200 200 -1000
+use sky130_fd_pr__pfet_01v8_M76SG9  XM1
+timestamp 1778034313
+transform 1 0 158 0 1 1366
+box -211 -2619 211 2619
+use sky130_fd_pr__nfet_01v8_BPLEJE  XM2
+timestamp 1778034313
+transform 1 0 527 0 1 -296
+box -211 -1010 211 1010
+<< labels >>
+flabel metal1 0 0 200 200 0 FreeSans 256 0 0 0 vdd
+port 0 nsew
+flabel metal1 0 -400 200 -200 0 FreeSans 256 0 0 0 in
+port 1 nsew
+flabel metal1 0 -800 200 -600 0 FreeSans 256 0 0 0 out
+port 2 nsew
+flabel metal1 0 -1200 200 -1000 0 FreeSans 256 0 0 0 vss
+port 3 nsew
+<< end >>

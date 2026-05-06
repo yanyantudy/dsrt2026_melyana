@@ -1,0 +1,6 @@
+** sch_path: /foss/designs/dsrt/dsrt2026_melyana/inverter/inverter.sch
+.subckt inverter vdd in out vss
+*.PININFO in:I out:O vdd:B vss:B
+XM1 out in vdd vdd sky130_fd_pr__pfet_01v8 L=0.15 W=24 nf=1 m=1
+XM2 out in vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=8 nf=1 m=1
+.ends
